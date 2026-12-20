@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VisionAI - Object Detection</title>
+
+    <link rel="stylesheet" href="style.css">
+
+<!-- TensorFlow.js -->
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js"></script>
+
+<!-- COCO-SSD -->
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd@2.2.3/dist/coco-ssd.min.js"></script>
+
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>VisionAI</h1>
+        <p>AI-Powered Object Detection System</p>
+    </header>
+
+    <!-- Main Section -->
+    <main>
+
+        <!-- Welcome Section -->
+        <section class="welcome">
+            <h2>AI Object Detection</h2>
+            <p>Upload an image and let AI identify objects automatically.</p>
+        </section>
+
+        <!-- Image Upload Section -->
+        <section class="upload-section">
+            <h3>Upload Your Image</h3>
+
+            <input type="file" id="imageInput" accept="image/*">
+
+            <p>Choose an image to start object detection.</p>
+        </section>
+
+        <!-- Image Preview Section -->
+        <section class="preview-section">
+            <h3>Image Preview</h3>
+
+            <div class="image-container">
+                <img id="previewImage" alt="Uploaded image preview">
+            </div>
+
+            <button id="detectButton" type="button">
+                Detect Objects
+            </button>
+        </section>
+
+        <!-- Detection Results Section -->
+        <section class="results-section">
+            <h3>Detection Results</h3>
+
+            <p>Objects Detected: <span id="objectCount">0</span></p>
+
+            <div id="results">
+                <p>No objects detected yet.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>VisionAI | Powered by TensorFlow.js</p>
+    </footer>
+<script src="app.js"></script>
+</body>
+</html>
